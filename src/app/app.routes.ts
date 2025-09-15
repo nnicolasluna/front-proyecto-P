@@ -12,17 +12,19 @@ export const routes: Routes = [
     redirectTo: 'auth/login',
   },
   {
-    path: 'nico',
+    path: 'home',
     component: Layout,
     children: [
-   /*    {
-				path: 'home',
-				loadChildren: (): Promise<Routes> => import('./modules/home/home.routes').then((m) => m.routes),
-			}, */
+
 			{
 				path: 'profile',
 				loadChildren: (): Promise<Routes> => import('./modules/profile/profile.routes').then((m) => m.routes),
 			},
+
+         /*    {
+				path: 'home',
+				loadChildren: (): Promise<Routes> => import('./modules/home/home.routes').then((m) => m.routes),
+			}, */
     ],
   },
 ];
