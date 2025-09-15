@@ -1,0 +1,14 @@
+.layout-wrapper {
+  display: flex;
+  height: 100vh;
+}
+
+.layout-main-container {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 20px;
+}
+
+app-sidebar {
+  width: 75px;
+}

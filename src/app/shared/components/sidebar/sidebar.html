@@ -1,1 +1,20 @@
-<p>sidebar works!</p>
+<div class="sidebar">
+  <ul>
+    <li>
+      <a href="#" class="logo">
+        <span class="icon">
+          <mat-icon aria-hidden="false" aria-label="Example home icon" fontIcon="code"></mat-icon>
+        </span>
+        <span class="text">How To Dev</span>
+      </a>
+    </li>
+    <li *ngFor="let item of menuItems">
+      <a [href]="item.link">
+        <span class="icon">
+          <mat-icon [fontIcon]="item.icon"></mat-icon>
+        </span>
+        <span class="text">{{ item.text }}</span>
+      </a>
+    </li>
+  </ul>
+</div>

@@ -15,7 +15,8 @@
             formControlName="email"
             placeholder="ejemplo@correo.com"
             [class.error]="email?.invalid && email?.touched">
-          <i class="icon email-icon">📧</i>
+
+
         </div>
         <div *ngIf="email?.invalid && email?.touched" class="error-message">
           <span *ngIf="email?.errors?.['required']">El correo es requerido</span>
@@ -33,12 +34,7 @@
             formControlName="password"
             placeholder="••••••••"
             [class.error]="password?.invalid && password?.touched">
-          <button
-            type="button"
-            class="password-toggle"
-            (click)="togglePasswordVisibility()">
-            <i>{{ hidePassword ? '👁️' : '🙈' }}</i>
-          </button>
+
         </div>
         <div *ngIf="password?.invalid && password?.touched" class="error-message">
           <span *ngIf="password?.errors?.['required']">La contraseña es requerida</span>
